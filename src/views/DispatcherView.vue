@@ -2,7 +2,15 @@
     <div id="orders">
       <div id="orderList">
         <div v-for="(order, key) in orders" v-bind:key="'order'+key">
-          #{{ key }}: {{ order.orderItems.join(", ") }}
+          #{{ key }}:
+          <span v-for="(amount, name, index) in order.orderItems" v-bind:key="name">
+            {{ name }}({{ amount }})
+            <span v-if="index < Object.keys(order.orderItems).length - 1">, </span>
+          </span>
+          <div class="customer-info" v-if="order.customerInfo">
+          {{ order.customerInfo.name }} ({{ order.customerInfo.email }}, {{ order.customerInfo.payment }}, {{ order.customerInfo.gender }})
+          </div>
+          <hr>
         </div>
         <button v-on:click="clearQueue">Clear Queue</button>
       </div>
@@ -13,6 +21,7 @@
       </div>
     </div>
   </template>
+
   <script>
   import io from 'socket.io-client'
   const socket = io("localhost:3000");
@@ -39,6 +48,7 @@
     }
   }
   </script>
+
   <style>
   #orderList {
     top:1em;
@@ -69,5 +79,10 @@
     height:20px;
     text-align: center;
   }
+
+  .customer-info {
+  font-style: Times New Roman;
+  margin-left: 20px;
+}
   </style>
   

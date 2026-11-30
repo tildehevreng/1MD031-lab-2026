@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Super smashed burger",
+    "tag": "Vår populäraste burgare. Smashed dubbelpuck, 2x150 gram kött och massa ost.",
+    "kCal": 800,
+    "lactose": true,
+    "gluten": true,
+    "legumes": false,
+    "description": "Tryffel och massa ost",
+    "img": "/img/smash-burger.jpg"
+  },
+  {
+    "name": "Vegan burger",
+    "tag": "Sveriges godaste veganska burgare. Inte lika god som super smashed burger, men ändå krispig och saftig.",
+    "kCal": 400,
+    "lactose": false,
+    "gluten": true,
+    "legumes": true,
+    "description":"Bönor och grönsaker",
+    "img": "/img/vegan-burger.jpg"
+  },
+  {
+    "name": "Tasty burger",
+    "tag": "En helt vanlig väldigt klassisk burgare. Kött, ost, sallad, tomat, lök och dressing. Enkelt och gott.",
+    "kCal": 600,
+    "lactose": true,
+    "gluten": true,
+    "legumes": false,
+    "description":"Dubbel cheese burgare. ",
+    "img": "/img/tasty-burger.jpg"
+  }
+]
